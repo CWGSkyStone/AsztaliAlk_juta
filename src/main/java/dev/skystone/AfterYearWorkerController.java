@@ -4,13 +4,13 @@ import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.TextField;
 
-public class NameWorkerSceneController {
+public class AfterYearWorkerController {
 
     @FXML
-    private TextField searchForNameField;
+    private TextField afterYearWorkerResultField;
 
     @FXML
-    private TextField searchForNameResultField;
+    private TextField afterYearWorkerSearchField;
 
     @FXML
     void onClickBackButton(ActionEvent event) {

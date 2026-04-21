@@ -4,13 +4,10 @@ import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.TextField;
 
-public class AfterYearWorkerSceneController {
+public class HighestOrLowestSalaryController {
 
     @FXML
-    private TextField afterYearWorkerResultField;
-
-    @FXML
-    private TextField afterYearWorkerSearchField;
+    private TextField resultField;
 
     @FXML
     void onClickBackButton(ActionEvent event) {
@@ -18,7 +15,12 @@ public class AfterYearWorkerSceneController {
     }
 
     @FXML
-    void onClickSearchButton(ActionEvent event) {
+    void onClickSearchHighestButton(ActionEvent event) {
+
+    }
+
+    @FXML
+    void onClickSearchLowestButton(ActionEvent event) {
 
     }
 
