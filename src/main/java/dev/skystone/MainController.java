@@ -29,36 +29,40 @@ public class MainController {
 
     @FXML
     void onClickAfterYearWorkerScene(ActionEvent event) {
-
+        App.setRoot("afterYearWorkerScene");
     }
 
     @FXML
     void onClickCityWorkerScene(ActionEvent event) {
-
+        App.setRoot("cityWorkerScene");
     }
     @FXML
     void onClickCityWorkerSalaryScene(ActionEvent event) {
-
+        App.setRoot("cityWorkerSalaryScene");
     }
 
     @FXML
     void onClickClose(ActionEvent event) {
+        Stage stage = (Stage) ((javafx.scene.Node) event.getSource())
+        .getScene()
+        .getWindow();
 
+        stage.close();
     }
 
     @FXML
     void onClickHighestOrLowestSalaryScene(ActionEvent event) {
-
+        App.setRoot("highestOrLowestSalaryScene");
     }
 
     @FXML
     void onClickLongTimeWorkerScene(ActionEvent event) {
-
+        App.setRoot("longTimeWorkerSalaryScene");
     }
 
     @FXML
     void onClickNameWorkerScene(ActionEvent event) {
-
+        App.setRoot("nameWorkerScene");
     }
 
 }

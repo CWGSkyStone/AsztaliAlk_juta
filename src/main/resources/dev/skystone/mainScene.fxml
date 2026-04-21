@@ -20,7 +20,7 @@
          <font>
             <Font size="24.0" />
          </font></Button>
-      <Button layoutX="301.0" layoutY="210.0" mnemonicParsing="false" onAction="#onClickLongTimeWorkerScene" prefHeight="51.0" prefWidth="477.0" text="____-ben kezdő munkás fizetése">
+      <Button layoutX="301.0" layoutY="210.0" mnemonicParsing="false" onAction="#onClickLongTimeWorkerScene" prefHeight="51.0" prefWidth="477.0" text="____-ban/ben kezdő munkás fizetése">
          <font>
             <Font size="24.0" />
          </font></Button>
