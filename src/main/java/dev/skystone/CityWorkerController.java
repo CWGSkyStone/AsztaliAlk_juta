@@ -19,7 +19,6 @@ public class CityWorkerController {
 
     @FXML
     void onClickSearchButton(ActionEvent event) {
-
     }
 
 }
